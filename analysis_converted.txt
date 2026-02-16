@@ -1,0 +1,100 @@
+﻿Analyzing pomoduo...                                            
+
+   info - Use 'const' with the constructor to improve performance - lib\core\config\app_theme.dart:16:20 - prefer_const_constructors
+  error - The expression of a constant pattern must be a valid constant - lib\core\config\routes\app_router.dart:16:12 - constant_pattern_with_non_constant_expression
+   info - Use 'const' for final variables initialized to a constant value - lib\core\services\dummy_data_service.dart:62:5 - prefer_const_declarations
+  error - The named parameter 'settings' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:37:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 1 found - lib\core\services\notification_service.dart:38:7 - extra_positional_arguments_could_be_named
+  error - The named parameter 'id' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:78:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 4 found - lib\core\services\notification_service.dart:79:7 - extra_positional_arguments_could_be_named
+  error - The named parameter 'id' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:104:43 - missing_required_argument
+  error - The named parameter 'notificationDetails' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:104:43 - missing_required_argument
+  error - The named parameter 'scheduledDate' is required, but there's no corresponding argument - lib\core\services\notification_service.dart:104:43 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 5 found - lib\core\services\notification_service.dart:105:7 - extra_positional_arguments_could_be_named
+  error - The named parameter 'uiLocalNotificationDateInterpretation' isn't defined - lib\core\services\notification_service.dart:111:7 - undefined_named_parameter
+  error - Undefined name 'UILocalNotificationDateInterpretation' - lib\core\services\notification_service.dart:112:11 - undefined_identifier
+warning - Unused import: 'package:hive_flutter/hive_flutter.dart' - lib\features\gamification\data\datasources\gamification_local_datasource.dart:1:8 - unused_import
+warning - Unused import: 'package:hive_flutter/hive_flutter.dart' - lib\features\goals\data\datasources\goals_local_datasource.dart:1:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\goals\presentation\pages\goals_page.dart:198:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\goals\presentation\pages\goals_page.dart:209:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\goals\presentation\pages\goals_page.dart:227:39 - deprecated_member_use
+warning - Unused import: '../../../../core/constants/asset_placeholders.dart' - lib\features\home\presentation\pages\home_page.dart:20:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\home_page.dart:106:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\home_page.dart:107:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\home_page.dart:109:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\home_page.dart:251:22 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\features\home\presentation\pages\home_page.dart:252:27 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\home_page.dart:285:35 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\features\home\presentation\pages\home_page.dart:287:39 - prefer_const_literals_to_create_immutables
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\animated_gradient_background.dart:57:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\animated_gradient_background.dart:58:37 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\focus_pet_provider.g.dart:24:27 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\focus_pet_provider.g.dart:41:28 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\pomodoro_provider.g.dart:25:33 - deprecated_member_use
+   info - 'AutoDisposeFutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\quotes_provider.g.dart:22:25 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\quotes_provider.g.dart:36:27 - deprecated_member_use
+   info - 'AutoDisposeProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\quotes_provider.g.dart:52:33 - deprecated_member_use
+  error - The named parameter 'id' is required, but there's no corresponding argument - lib\features\pomodoro\presentation\providers\timer_provider.dart:152:59 - missing_required_argument
+  error - Too many positional arguments: 0 expected, but 1 found - lib\features\pomodoro\presentation\providers\timer_provider.dart:152:66 - extra_positional_arguments_could_be_named
+   info - Don't invoke 'print' in production code - lib\features\pomodoro\presentation\providers\timer_provider.dart:215:7 - avoid_print
+  error - 1 positional argument expected by '_startTimer', but 0 found - lib\features\pomodoro\presentation\providers\timer_provider.dart:225:19 - not_enough_positional_arguments
+   info - 'AutoDisposeFutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\pomodoro\presentation\providers\today_record_provider.g.dart:22:26 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\animated_circular_timer.dart:69:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\animated_circular_timer.dart:85:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\animated_circular_timer.dart:125:50 - deprecated_member_use
+  error - The type 'TimerState' isn't exhaustively matched by the switch cases since it doesn't match the pattern 'TimerState.breakRunning' - lib\features\pomodoro\presentation\widgets\animated_circular_timer.dart:148:5 - non_exhaustive_switch_statement
+  error - The type 'TimerState' isn't exhaustively matched by the switch cases since it doesn't match the pattern 'TimerState.breakRunning' - lib\features\pomodoro\presentation\widgets\animated_timer_control_button.dart:60:5 - non_exhaustive_switch_statement
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\animated_timer_control_button.dart:93:46 - deprecated_member_use
+  error - The type 'TimerState' isn't exhaustively matched by the switch cases since it doesn't match the pattern 'TimerState.breakRunning' - lib\features\pomodoro\presentation\widgets\circular_timer.dart:80:5 - non_exhaustive_switch_statement
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\daily_quote_card.dart:24:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\daily_quote_card.dart:30:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\daily_quote_card.dart:41:48 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\daily_quote_card.dart:45:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\daily_quote_card.dart:47:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\daily_todo_list.dart:100:36 - prefer_const_constructors
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\pomodoro\presentation\widgets\daily_todo_list.dart:120:19 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\daily_todo_list.dart:208:19 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\duration_slider.dart:44:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\pomodoro\presentation\widgets\encouragement_snackbar.dart:31:35 - deprecated_member_use
+  error - Undefined name 'focusPetEmojiProvider' - lib\features\pomodoro\presentation\widgets\focus_pet_widget.dart:13:29 - undefined_identifier
+  error - Undefined name 'focusPetStatusProvider' - lib\features\pomodoro\presentation\widgets\focus_pet_widget.dart:14:30 - undefined_identifier
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\pomodoro_progress_indicator.dart:52:24 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\task_input_field.dart:77:26 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\pomodoro\presentation\widgets\task_input_field.dart:78:25 - prefer_const_constructors
+  error - The type 'TimerState' isn't exhaustively matched by the switch cases since it doesn't match the pattern 'TimerState.breakRunning' - lib\features\pomodoro\presentation\widgets\timer_control_button.dart:19:5 - non_exhaustive_switch_statement
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\shop\presentation\pages\shop_page.dart:139:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\shop\presentation\pages\shop_page.dart:145:49 - deprecated_member_use
+warning - Unused import: '../../../../core/constants/asset_placeholders.dart' - lib\features\shop\presentation\providers\shop_provider.dart:5:8 - unused_import
+   info - Use 'const' with the constructor to improve performance - lib\features\social\presentation\pages\social_page.dart:26:19 - prefer_const_constructors
+warning - The value of the field '_isRoomCreated' isn't used - lib\features\social\presentation\widgets\duo_mode_view.dart:20:8 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\social\presentation\widgets\duo_mode_view.dart:85:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\social\presentation\widgets\duo_mode_view.dart:179:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\social\presentation\widgets\leaderboard_view.dart:28:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\social\presentation\widgets\leaderboard_view.dart:33:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\statistics\presentation\pages\statistics_page.dart:114:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\statistics\presentation\pages\statistics_page.dart:118:42 - deprecated_member_use
+   info - 'AutoDisposeFutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\statistics\presentation\providers\monthly_records_provider.g.dart:149:8 - deprecated_member_use
+   info - 'AutoDisposeFutureProviderRef' is deprecated and shouldn't be used. will be removed in 3.0.0. Use Ref instead - lib\features\statistics\presentation\providers\monthly_records_provider.g.dart:278:30 - deprecated_member_use
+warning - Unused import: 'package:table_calendar/table_calendar.dart' - lib\features\statistics\presentation\widgets\calendar_tomato_builder.dart:2:8 - unused_import
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+cmd : 77 issues found
+. (ran in 6.3s)
+At line:1 char:1
++ cmd /c flutter anal
+yze > analysis.txt 2>
+&1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (77 issu   
+ es found. (ran i    
+n 6.3s):String)     [
+], RemoteExcept    io
+n
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
